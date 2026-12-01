@@ -3,6 +3,8 @@ package cn.fantasticmao.demo.java.database.flink;
 import cn.fantasticmao.demo.java.database.User;
 import org.apache.flink.api.common.functions.MapFunction;
 
+import java.time.LocalDateTime;
+
 /**
  * UserMapFunction
  *
@@ -18,6 +20,6 @@ public class UserMapFunction implements MapFunction<String, User> {
         String name = elements[1];
         Integer age = Integer.valueOf(elements[2]);
         String email = elements[3];
-        return new User(id, name, age, email);
+        return new User(id, name, age, email, LocalDateTime.now());
     }
 }

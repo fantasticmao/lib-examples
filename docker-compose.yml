@@ -124,6 +124,6 @@ services:
       - "6379:6379"
   zookeeper:
     container_name: lib-examples-zookeeper
-    image: zookeeper:3.8
+    image: zookeeper:3.9
     ports:
       - "2181:2181"
