@@ -13,16 +13,16 @@ dependencies = [
     "openpyxl>=3.1.5,<3.2",
     "pydantic>=2.12.5,<2.13",
     "redis>=7.1.0,<7.2",
-    "requests>=2.32.5,<2.33",
-    "open3d>=0.19.0",
-    "opencv-python>=4.13.0",
-    "dracopy>=2.0.0",
-    "transformers>=5.16.1",
-    "torch>=2.13.0",
+    "requests>=2.34.2",
+    "open3d>=0.20.0",
+    "opencv-python>=5.1.0.95",
+    "dracopy>=2.2.0",
+    "transformers>=5.24.1",
+    "torch>=2.15.0",
 ]
 
 [project.optional-dependencies]
-ruff = ["ruff>=0.14.9"]
+ruff = ["ruff>=0.17.6"]
 pyright = ["pyright>=1.1.407"]
 pytest = ["pytest>=9.0.2"]
 
